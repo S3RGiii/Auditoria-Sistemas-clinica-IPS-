@@ -26,7 +26,7 @@ El backlog no reemplaza la bitacora de versiones. La diferencia es:
 | BK-003 | Incorporar carta de presentacion. | Validado | Carta con remitente, destinatario, fecha de emision y alcance general. | `09_carta_presentacion.md` V0.1; estructura recomendada por supervisor | Coordinador / redactora |
 | BK-004 | Crear indice navegable del informe final. | Validado | Indice alineado con las secciones finales del documento. | `10_indice_informe.md` V0.1; estructura recomendada por supervisor | Redactora |
 | BK-005 | Completar alcance y metodologia. | Validado | Explicar que se audito, como se audito y que estandares se aplicaron. | `02_alcance_y_metodologia.md` V0.2, `INDICE_MAESTRO.md` | Equipo auditor |
-| BK-006 | Desarrollar hallazgos detallados por dominio. | Pendiente | Cada hallazgo debe incluir dominio, control, riesgo, evidencia PT y conclusion. | `03_hallazgos_por_dominio.md`, matriz de hallazgos indexada | Equipo auditor |
+| BK-006 | Desarrollar hallazgos detallados por dominio. | Validado | Cada hallazgo debe incluir dominio, control, riesgo, evidencia PT y conclusion. | `03_hallazgos_por_dominio.md`, matriz de hallazgos indexada | Equipo auditor |
 | BK-007 | Completar recomendaciones priorizadas. | Pendiente | Recomendaciones accionables, ordenadas por urgencia e impacto, con plazo compromiso. | `04_recomendaciones_priorizadas.md` | Equipo auditor |
 | BK-008 | Definir anexos del informe final. | Pendiente | Anexos seleccionados sin sobrecargar el cuerpo principal. | `05_anexos_y_referencias.md` | Redactora |
 | BK-009 | Validar consistencia integral del informe. | Pendiente | Sin contradicciones contra `INDICE_MAESTRO.md`; referencias cruzadas completas. | `06_control_de_consistencia.md` | Coordinador |
