@@ -29,11 +29,12 @@ Este archivo registra la trazabilidad del proceso de construccion del Informe Ej
 | 0.3 | Julio 2026 | `06_control_de_consistencia.md`, `08_backlog_controlado.md` | Actualizacion de controles y estado de tareas BK-003 y BK-004. | Dejar trazabilidad del avance y validar la estructura formal. | `09_carta_presentacion.md`, `10_indice_informe.md` | Registrado |
 | 0.4 | Julio 2026 | `02_alcance_y_metodologia.md` | Refinamiento de alcance, metodologia, evidencia documental y criterio de lectura ejecutiva. | Explicar con mayor precision que se audito, como se audito y por que se aplicaron OET a controles deficientes. | `INDICE_MAESTRO.md`; backlog BK-005 | Registrado |
 | 0.4 | Julio 2026 | `06_control_de_consistencia.md`, `08_backlog_controlado.md` | Actualizacion de control de consistencia y estado de BK-005. | Registrar validacion del alcance y metodologia contra la fuente de verdad. | `02_alcance_y_metodologia.md` V0.2 | Registrado |
+| 0.5 | Julio 2026 | `03_hallazgos_por_dominio.md` | Redaccion de 10 hallazgos detallados (5 puntos: Trazabilidad, Descripcion, Causa Raiz, Recomendacion, Impacto) por dominio. | Cumplir estructura ITAF/ISACA solicitada por el usuario, traduciendo deficiencias tecnicas a impacto ejecutivo. | `INDICE_MAESTRO.md` y `Acta_Trabajo_Campo_Clinica_Salud_Integral.md` | Registrado |
 
 ## 4. Estado actual del informe
 
-- Estado global: Borrador V0.4 en construccion.
-- Ultimo hito completado: alcance y metodologia refinados.
-- Siguiente hito: desarrollar hallazgos detallados por dominio con evidencia documentada.
+- Estado global: Borrador V0.5 en construccion.
+- Ultimo hito completado: desarrollar hallazgos detallados por dominio con evidencia documentada (BK-006).
+- Siguiente hito: completar recomendaciones priorizadas (BK-007).
 - Riesgo principal de calidad: que las secciones tecnicas posteriores sobrecarguen el documento principal.
 - Control aplicado: mantener el cuerpo principal orientado a decision ejecutiva y mover detalle tecnico profundo a anexos.
